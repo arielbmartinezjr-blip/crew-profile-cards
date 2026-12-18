@@ -1,6 +1,6 @@
 // Crew Profile Cards: keeps the app on this PC so it opens offline.
 // Change VERSION when you upload a new index.html, so the installed app picks it up.
-const VERSION = 'crew-cards-v5';
+const VERSION = 'crew-cards-v6';
 const FILES = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', function (e) {
